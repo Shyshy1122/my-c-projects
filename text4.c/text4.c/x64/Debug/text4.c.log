@@ -1,0 +1,4 @@
+﻿D:\软件\编程软件\VS\MSBuild\Microsoft\VC\v180\Microsoft.CppClean.targets(77,5): warning : 对路径“d:\code\c\text4.c\x64\debug\text4.c.exe”的访问被拒绝。
+  text5.c
+D:\Code\C\text4.c\text4.c\text5.c(218,7): warning C4244: “函数”: 从“time_t”转换到“unsigned int”，可能丢失数据
+LINK : fatal error LNK1104: 无法打开文件“D:\Code\C\text4.c\x64\Debug\text4.c.exe”
