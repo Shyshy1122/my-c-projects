@@ -2,3 +2,12 @@
 *.slnx
 *.vcxproj
 *.suo
+*.obj
+*.ilk
+*.pdb
+*.log
+*.idb
+*.exe
+*.recipe
+*.user
+*.filters

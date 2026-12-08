@@ -2,35 +2,103 @@
 #include<stdio.h>
 #include<stdlib.h>
 #include<time.h>
+//int add(int num1, int num2);
+//int subtract(int num1, int num2);
+//int multiply(int num1, int num2);
+//int divide(int num1, int num2);
+//int main()
+//{
+//	int(*p[4])(int,int) = {add,subtract,multiply,divide};
+//	int num1, num2,choose;
+//	printf("please enter two numbers:");
+//	scanf("%d%d", &num1, &num2);
+//	printf("please choose:");
+//	scanf("%d", &choose);
+//	if (choose < 5 && choose>0)
+//	{
+//		int res = p[choose - 1](num1,num2);
+//		printf("%d", res);
+//	}
+//	else
+//		printf("no choose");
+//	return 0;
+//}
+//int add(int num1, int num2)
+//{
+//	return num1 + num2;
+//}
+//int subtract(int num1, int num2)
+//{
+//	return num1 - num2;
+//}
+//int multiply(int num1, int num2)
+//{
+//	return num1 * num2;
+//}
+//int divide(int num1, int num2)
+//{
+//	return num1 / num2;
+//}
+//typedef struct herostats
+//{
+//	char name[100];
+//	int gon;
+//	int fang;
+//	int blood;
+//}hs;
+//void hero(hs* p);
+//int main()
+//{
+//	 hs hero1 = { "zhangfei",120,188,500 };
+//	 hs hero2 = { "zhaoyun",188,140,350 };
+//	 hs hero3 = { "hanxin",200,188,798 };
+//	hs hsarr[3] = { hero1,hero2,hero3 };
+//	for (int j = 0;j < 3;j++)
+//	{
+//		printf("please");
+//		hero(&(hsarr[j]));
+//	}
+//	for (int i = 0;i < 3;i++)
+//	{
+//		hs temp = hsarr[i];
+//		printf("name:%s ,attack:%d ,defense:%d ,blood:%d \n", temp.name, temp.gon, temp.fang, temp.blood);
+//	}
+//	return 0;
+//}
+//void hero(hs* p)
+//{
+//	scanf("%s", (*p).name);
+//	scanf("%d", &(*p).gon);
+//	scanf("%d", &(*p).fang);
+//	scanf("%d", &(*p).blood);
+//}
 int main()
 {
-	/*int arr1[] = { 7,9,8,7,9,8,8 };
-	int arr2[] = { 8,6,8,6,8,6 };
-	int arr3[] = { 8,6,8,6,8,6,8,6 };
-	int len1 = sizeof(arr1) / sizeof(int);
-	int len2 = sizeof(arr2) / sizeof(int);
-	int len3 = sizeof(arr3) / sizeof(int);
-	int lenarr[] = { len1,len2,len3 };
-	int* arr[] = { arr1,arr2,arr3 };
-	for (int i = 0;i < 3;i++)
+	struct spot
 	{
-		for (int j = 0;j < lenarr[i];j++)
-		{
-			printf("%d ", arr[i][j]);
-		}
-		printf("\n");
-	}*/
-	int arr[3][5] = { {1,2,3,4,5},{6,7,8,9,10},{6,8,66,88,888} };
-	int(*p)[5] = &arr;
-	for (int i = 0;i < 3;i++)
+		char name[100];
+		int count;
+	};
+	struct spot arr[4] = { {"A",0},{"B",0},{"C",0},{"D",0 } };
+	srand(time(NULL));
+	for (int i = 0;i < 80;i++)
 	{
-		for (int j = 0;j < 5;j++)
-		{
-			printf("%d ", *(*p + j));
-		}
-		printf("\n");
-		p++;
+		int choose = rand() % 4;
+		arr[choose].count++;
 	}
-
+	int max = arr[0].count;
+	for (int j = 1;j < 4;j++)
+	{
+		if (arr[j].count > max)
+			max = arr[j].count;
+	}
+	for (int n = 0;n < 4;n++)
+	{
+		if (arr[n].count == max)
+		{
+			printf("spot's:%s ,count's:%d ",arr[n].name,arr[n].count);
+			break;
+		}
+	}
 	return 0;
 }
