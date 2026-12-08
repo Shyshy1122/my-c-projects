@@ -1,3 +1,0 @@
-﻿  text.c
-D:\Code\C\text.c\text.c\text.c(83,8): warning C4244: “函数”: 从“time_t”转换到“unsigned int”，可能丢失数据
-  text.c.vcxproj -> D:\Code\C\text.c\x64\Debug\text.c.exe
