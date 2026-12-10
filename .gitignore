@@ -11,3 +11,5 @@
 *.recipe
 *.user
 *.filters
+x64/
+*.tlog
